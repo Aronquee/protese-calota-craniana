@@ -1,0 +1,13 @@
+/COM,ANSYS RELEASE 2026 R1           BUILD 26.1      UP20260202       19:54:40
+
+ *** WARNING ***                         ELAPSED TIME =       5.432   TIME= 19:54:41
+ Element shape checking is currently inactive.  Issue SHPP,ON or         
+ SHPP,WARN to reactivate, if desired.                                    
+
+ *** WARNING ***                         ELAPSED TIME =       5.470   TIME= 19:54:41
+ Material number 5 (used by element 38497) should normally have at least 
+ one MP or one TB type command associated with it.  Output of energy by  
+ material may not be available.                                          
+
+ *** WARNING ***                         ELAPSED TIME =       7.858   TIME= 19:54:44
+ Coefficient ratio exceeds 1.0e8 - Check results.                        

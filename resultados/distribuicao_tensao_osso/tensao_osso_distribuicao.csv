@@ -1,0 +1,16 @@
+estatistica,Ti_Pa,PEEK_Pa,PMMA_Pa,PEEK_sobre_Ti,PMMA_sobre_Ti
+"media (ponderada por volume)",185,279,282,1.51,1.52
+"mediana",122,165,166,1.36,1.36
+"p90",445,666,671,1.50,1.51
+"p99",1002,1766,1808,1.76,1.80
+"p99.9",1634,3179,3346,1.94,2.05
+"maximo nodal (contato do relatorio: osso amarrado ao implante)",6348,18180,20484,2.86,3.23
+"maximo nodal (contato invertido: implante amarrado ao osso)",6006,10974,11652,1.83,1.94
+
+distancia_ao_implante_mm,Ti_kPa,PEEK_kPa,PMMA_kPa,PEEK_sobre_Ti
+0-1,0.691,1.291,1.319,1.87
+1-2,0.518,0.844,0.858,1.63
+2-4,0.384,0.592,0.602,1.54
+4-8,0.268,0.387,0.391,1.44
+8-16,0.124,0.174,0.174,1.40
+>16,0.028,0.039,0.039,1.39

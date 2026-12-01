@@ -1,0 +1,29 @@
+# Resultados do solver do Ansys (grandes e regeneráveis com Solve)
+*.rst
+*.rth
+*.esav
+*.full
+*.emat
+*.mode
+
+# Arquivos temporários do Ansys
+*.lock
+*.page
+cleanup-ansys-*.bat
+*_files/.lock
+*_files/dp0/*/MECH/*.BCS
+*_files/dp0/*/MECH/*.ldhi
+*_files/dp0/*/MECH/*.r0*
+
+# Saídas do solver Python (regeneráveis)
+solver/res.pkl
+solver/dist.pkl
+solver/out/
+solver/summary_*.pkl
+__pycache__/
+
+# Sistema operacional
+.DS_Store
+._*
+Thumbs.db
+~$*

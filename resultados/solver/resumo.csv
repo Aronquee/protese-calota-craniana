@@ -1,0 +1,5 @@
+material,E_implante_Pa,nu,desloc_max_implante_m,desloc_max_osso_m,vonMises_max_implante_Pa,vonMises_max_osso_Pa
+PEEK,3.8e9,0.39,1.718e-07,3.464e-09,77402,18180
+PMMA,2.8e9,0.37,2.317e-07,3.707e-09,76961,20484
+Ti-6Al-4V (mesmo solver; referencia),1.069e11,0.323,7.048e-09,1.008e-09,76365,6348
+Ti-6Al-4V (Ansys original),1.069e11,0.323,7.083e-09,,74601,6163
